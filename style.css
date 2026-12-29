@@ -299,7 +299,20 @@ body { overflow-x: clip; }
 }
 
 /* ===== TEXTO DEL INICIO: no se encima con el círculo ===== */
-.home-content p { max-width: 36vw; }
+
+.home-content p {
+    max-width: 52rem;
+    font-size: 1.6rem;
+    line-height: 1.7;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .home-content p {
+        max-width: 100%;
+        text-align: center;
+    }
+}
 
 @media (min-width: 769px) and (max-width: 991px) {
   .foto-movil { display: none; }
