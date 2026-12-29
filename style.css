@@ -297,3 +297,26 @@ body { overflow-x: clip; }
 @media (max-width: 580px) {
   .formulario { grid-template-columns: 1fr; }
 }
+
+/* ===== TEXTO DEL INICIO: no se encima con el círculo ===== */
+.home-content p { max-width: 36vw; }
+
+@media (min-width: 769px) and (max-width: 991px) {
+  .foto-movil { display: none; }
+  .profession-container .foto-box { display: flex; }
+  .home .profession-container .profession-box { right: -20%; }
+  .home .profession-container .overlay { right: -12%; }
+  .header:not(.sticky) .navbar a:nth-child(1), .header:not(.sticky) .navbar a:nth-child(2) { color: var(--white-color); }
+  .header:not(.sticky) .navbar a.active::before { background: var(--white-color); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .home-content p { max-width: none; }
+}
+
+.proyecto:nth-child(5) { grid-column: 1 / -1; }
+.proyecto:nth-child(5) i { background: linear-gradient(135deg, #9b7ede, #5e4b9c); }
+
+@media (max-width: 991px) and (orientation: portrait) {
+  .home .profession-container .profession-box { display: none; }
+}
