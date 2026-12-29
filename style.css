@@ -337,3 +337,21 @@ body { overflow-x: clip; }
 @media (max-width: 991px) and (orientation: portrait) {
   .home .profession-container .profession-box { display: none; }
 }
+
+/* ===== MI FOTO EN EL INICIO ===== */
+.saludo { display: flex; align-items: center; gap: 2rem; margin-bottom: 1.5rem; }
+.foto-perfil { width: 12rem; height: 12rem; flex-shrink: 0; border-radius: 50%; object-fit: cover; border: .4rem solid var(--main-color); box-shadow: 0 .3rem 1rem var(--shadow-color); }
+.saludo h3 { font-size: 2.4rem; }
+.saludo h1 { font-size: 4.4rem; margin-bottom: 0; white-space: nowrap; }
+
+@media (max-width: 991px) {
+  .saludo h1 { font-size: 3.8rem; }
+  .foto-perfil { width: 10rem; height: 10rem; }
+}
+
+@media (max-width: 768px) {
+  .saludo { flex-direction: column; gap: 1.5rem; }
+  .saludo h1 { font-size: 4.6rem; }
+  .foto-perfil { width: 16rem; height: 16rem; }
+  .foto-movil { width: 24rem; }
+}
