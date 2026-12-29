@@ -301,10 +301,14 @@ body { overflow-x: clip; }
 /* ===== TEXTO DEL INICIO: no se encima con el círculo ===== */
 
 .home-content p {
-    max-width: 52rem;
+    max-width: min(60rem, calc(93vw - 800px));
     font-size: 1.6rem;
-    line-height: 1.7;
+    line-height: 1.5;
     text-align: left;
+}
+
+@media (max-width: 1200px) {
+    .home-content p { max-width: 35vw; }
 }
 
 @media (max-width: 768px) {
